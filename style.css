@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Livvic:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,900&display=swap');
+
+*{
+    font-family: "Livvic", sans-serif;  
+}
+.contact{
+    border: 2px solid #FFFFFF;
+    transition: 0.3s ease-in-out;
+    
+}
+.contact:hover{
+    background-color: #FFFFFF;
+    color: #012F34;
+}
+.h1{
+    margin-bottom: 60px;
+}
+.we{
+    margin-top: 40px;
+}
+.card{
+    position: relative;
+}
+.plus{
+    position: absolute;
+    transition: 0.3s ease-in-out;
+}
+.plus:hover{
+    background-color: #FFFFFF;
+
+}
+.tugmar{
+    border: 2px solid #012F34;
+    transition: 0.3s ease-in-out;
+}
+.tugmar:hover{
+    background-color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+    color: #F67E7E;
+}
+@media screen and (max-width:953px) and (min-width:710px) {
+    .we{
+        width: 457px;
+        height: 140px;
+    }
+}
+@media screen and (max-width:800px) and (min-width:710px) {
+    .we{
+        width: 457px;
+        height: 140px;
+    }
+    .cards{
+        gap: 10px;
+    }
+    .uch{
+        margin-top: 40px;
+    }
+}
+@media screen and (max-width:709px) and (min-width:400px) {
+    .we{
+        font-size: 15px;
+        width: 457px;
+        height: 140px;
+    }
+    .cards{
+        gap: 10px;
+    }
+    .uch{
+        margin-top: 40px;
+    }
+    .ikki{
+        margin-top: 0px;
+    }
+}
+@media screen and (max-width:679px) and (min-width:400px) {
+    .we{
+        font-size: 15px;
+        width: 457px;
+        height: 140px;
+    }
+    .cards{
+        gap: 10px;
+    }
+    .uch{
+        margin-top: 40px;
+    }
+    .ikki{
+        margin-top: 40px;
+    }
+    .div{
+        text-align: center;
+    }
+    .we{
+        text-align: center;
+    }
+}
+@media screen and (max-width:953px) and (min-width:710px) {
+    .past{
+        background-color: #004047;
+    }
+    .meet{
+        font-size: 32px;
+    }
+}
+@media screen and (max-width:1180px) and (min-width:995px){
+    .rasmlar{
+        gap: 50px;
+    }
+}
+@media screen and (max-width:994px) and (min-width:710px){
+    .rasmlar{
+        gap: 20px;
+    }
+    .pic1{
+        width: 113px;
+        height: 17px;
+    }
+    .pic2{
+        width: 114px;
+        height: 14px;
+    }
+    .pic3{
+        width: 112px;
+        height: 17px;
+    }
+    .pic4{
+        width: 103px;
+        height: 17px;
+    }
+    .pic5{
+        display: none;
+    }
+    .pic6{
+        display: flex;   
+    }
+    .some{
+        font-size: 32px;
+    }
+
+}
+@media screen and (max-width:1106px) and (min-width:800px){
+    .h2{
+        margin-left: 150px;
+    }
+    .tugmar{
+        margin-right: 150px;
+    }
+
+}
+@media screen and (max-width:956px) and (min-width:710px){
+    .h2{
+        font-size: 32px;
+        margin-left: 100px;
+    }
+    .tugmar{
+        margin-right: 100px;
+    }
+}
+@media screen and (max-width:709px) and (min-width:350px){
+    .h2{
+        font-size: 32px;
+        /* margin-left: 100px; */
+        width: 300px;
+        text-align: center;
+        margin-left: 0;
+
+    }
+    .tugmar{
+        margin-top: 20px; 
+        /* margin-right: 100px; */
+        margin-right: 10px;
+    }
+    .two{
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:1100px) and (min-width:650px){
+   nav .container{
+        padding-left: 50px;
+        padding-right: 50px;
+   }
+   footer .container{
+        padding-left: 50px;
+        padding-right: 50px;
+   }
+}
+@media screen and (max-width:850px) and (min-width:710px){
+    .one{
+        display: flex;
+        flex-direction: column ;
+        justify-content: center;
+        margin-left: 200px; 
+    }
+    .div{
+        text-align: center;
+        margin-right: 120px;
+        
+    }
+    .we {
+        text-align: center;
+    }
+
+}
+@media screen and (max-width:710px) and (min-width:350px){
+    .rasmlar{
+        flex-direction: column;
+    }
+    .pic1{
+        width: 146px;
+        height:20;
+    }
+    .pic2{
+        width: 162px;
+        height: 16px;
+    }
+    .pic3{
+        width: 159px;
+        height: 20px;
+    }
+    .pic4{
+        width: 146px;
+        height: 20px;
+    }
+    .pic5{
+        display: flex;
+        width: 86px;
+        height: 32px; 
+    }
+    .pic6{
+        display: none;
+          
+    }
+    .some{
+        font-size: 32px;
+    }
+    .meet{
+        font-size: 32px;
+    }
+   
+    .nature{
+        width: 96px;
+        height: 24px;
+    }
+    .apps{
+        margin-top: 20px;
+    }
+    footer{
+        padding-top: 70px;
+        padding-bottom: 90px;
+    }
+    .h1{
+        margin-left: 120px;
+    }
+    .card{
+        width: 340px;
+    }
+}
+@media screen and (max-width:600px) and (min-width:350px){
+    .chiziq{
+        display: flex;
+    }
+    ul{
+        display:none ;
+    }
+    nav .container{
+        padding-left: 50px;
+        padding-right: 50px;
+   }
+   .we{
+    font-size: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin: 0 auto;
+   }
+   .div{
+    font-size: 40px;
+    margin: 0 auto;
+
+   }
+    .three{
+        flex-direction: column;
+        margin-left: 180px;
+        
+    }
+   
+}
+ @media screen and (max-width:679px) and (min-width:600px){
+    .div{
+        margin: 0 auto;
+    }
+    .we{
+        margin: 0 auto;  
+    }
+    }
+    @media screen and (max-width:600px) and (min-width:550px){
+        .three{
+            margin-left: 240px;
+        }
+    }
+    @media screen and (max-width:550px) and (min-width:500px){
+        .three{
+            margin-left: 210px;
+        }
+    }
